@@ -1,0 +1,8 @@
+prefix=/home/ruchira/Desktop/irp/devel
+
+Name: d_star_planner
+Description: Description of d_star_planner
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

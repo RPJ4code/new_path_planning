@@ -1,0 +1,2 @@
+d_star_planner:dynamic_environment
+-DCATKIN_DEVEL_PREFIX=/home/ruchira/Desktop/irp/devel -DCMAKE_INSTALL_PREFIX=/home/ruchira/Desktop/irp/install -G Unix Makefiles

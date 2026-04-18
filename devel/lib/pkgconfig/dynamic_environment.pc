@@ -1,0 +1,8 @@
+prefix=/home/ruchira/Desktop/irp/devel
+
+Name: dynamic_environment
+Description: Description of dynamic_environment
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
